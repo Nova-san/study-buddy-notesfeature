@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Buddy - Notes</title>
+    <link rel="stylesheet" href="{% static 'notes/styles.css' %}">
+</head>
+<body>
+    
+    <header class="sb-header">
+        <div class="header-content">
+            <h1>Study <span class="highlight-blue">Buddy</span></h1>
+            <p class="sb-subtitle">Simple Notes for Smarter Studying</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <main class="sb-main">
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section class="delete-section">
+    <h2>Delete this note?</h2>
+    <p>“{{ note.title|default:"Untitled note" }}” will be permanently removed.</p>
+
+    <form method="post" class="delete-form">
+        {% csrf_token %}
+        <button type="submit" class="btn-danger">Yes, delete</button>
+        <a href="{% url 'note_detail' note.pk %}" class="btn-secondary">Cancel</a>
+    </form>
+</section>
+{% endblock %}
